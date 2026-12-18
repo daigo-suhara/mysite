@@ -1,6 +1,6 @@
 ---
 title: "About"
-description: "I conduct robotics research in graduate school and contribute as a maintainer of the Metal3 open source project."
+description: "I conduct robotics research in graduate school and contribute as a member of the release team for the Metal3 open source project."
 showDate: false
 showReadingTime: false
 showWordCount: false
@@ -11,7 +11,7 @@ showTableOfContents: true
 layoutBackgroundHeaderSpace: false
 ---
 
-I conduct robotics research in graduate school. I also contribute as a maintainer of [Metal3](https://metal3.io/), an open source project. My hobbies are photography and driving.
+I conduct robotics research in graduate school. I also contribute as a member of the release team for [Metal3](https://metal3.io/), an open source project. My hobbies are photography and driving.
 
 ## Career
 

@@ -1,15 +1,15 @@
 ---
-title: "Metal3.ioメンテナ"
+title: "Metal3.ioリリースチーム"
 summary: "CNCF Incubating ProjectであるMetal3.ioのリリースチームに所属"
 date: 2026-09-26
-description: "Metal3.ioプロジェクトにおけるメンテナ活動。"
+description: "Metal3.ioプロジェクトにおけるリリースチームとしての活動。"
 tags: ["Kubernetes", "Metal3", "Go", "OSS"]
 showDate: false
 showReadingTime: false
 showWordCount: false
 ---
 
-Kubernetesでベアメタルマシンを管理するOSS、[Metal3.io](https://metal3.io/)のメンテナとして活動しています。
+Kubernetesでベアメタルマシンを管理するOSS、[Metal3.io](https://metal3.io/)のリリースチームとして活動しています。
 
 ## Metal3とは
 

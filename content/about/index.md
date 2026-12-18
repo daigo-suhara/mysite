@@ -1,6 +1,6 @@
 ---
 title: "About"
-description: "大学院でロボットの研究に取り組んでいます。また、Metal3というOSSのメンテナーとして活動しています。"
+description: "大学院でロボットの研究に取り組んでいます。また、Metal3というOSSのリリースチームとして活動しています。"
 showDate: false
 showReadingTime: false
 showWordCount: false
@@ -11,7 +11,7 @@ showTableOfContents: true
 layoutBackgroundHeaderSpace: false
 ---
 
-大学院でロボットの研究に取り組んでいます。また、[Metal3](https://metal3.io/)というOSSのメンテナーとして活動しています。趣味はカメラとドライブです。
+大学院でロボットの研究に取り組んでいます。また、[Metal3](https://metal3.io/)というOSSのリリースチームとして活動しています。趣味はカメラとドライブです。
 
 ## 経歴
 

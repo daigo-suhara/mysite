@@ -1,15 +1,15 @@
 ---
-title: "Metal3.io Maintainer"
+title: "Metal3.io Release Team"
 summary: "Member of the release team for Metal3.io, a CNCF Incubating Project."
 date: 2026-09-26
-description: "Open-source maintenance work for the Metal3.io project."
+description: "Release team work for the Metal3.io open-source project."
 tags: ["Kubernetes", "Metal3", "Go", "Open Source"]
 showDate: false
 showReadingTime: false
 showWordCount: false
 ---
 
-I am a maintainer of [Metal3.io](https://metal3.io/), an open-source project for managing bare-metal hosts with Kubernetes.
+I am a member of the release team for [Metal3.io](https://metal3.io/), an open-source project for managing bare-metal hosts with Kubernetes.
 
 ## About Metal3
 
